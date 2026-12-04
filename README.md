@@ -1,27 +1,64 @@
 # puneri-khata-lens
-# Dukaan-to-Reel Studio
+# Puneri Khata-Lens
 
-An AI creative director, social media manager, and PR strategist built to replace expensive marketing agencies for Pune’s local businesses, neighborhood cafes, street food stalls, and solo creators.
+**AI-Powered Digital Bookkeeping for Local Businesses**
 
-Most small shopkeepers cannot afford dedicated PR or social media teams, leaving them struggling both to create engaging Instagram Reels and to understand what their likes, views, and reach numbers actually mean for business growth. 
+Puneri Khata-Lens is a multimodal AI bookkeeping assistant built for Pune’s local businesses, including kirana stores, tapris, tiffin services, and small retailers. It helps shopkeepers digitise traditional records using Google Gemini.
 
-Dukaan-to-Reel Studio solves this through a simple **Create, Track, and Grow** workflow powered by Gemini’s multimodal intelligence and hosted on Google Cloud Run.
+---
+
+## Overview
+
+Many small shopkeepers still rely on handwritten udhaar notebooks, paper bills, and scattered WhatsApp orders. Tracking pending payments and managing daily records manually is difficult and time-consuming.
+
+Puneri Khata-Lens turns everyday photos, screenshots, and voice notes into organised digital records without forcing shopkeepers to change how they work.
+
+---
+
+## Key Features
+
+* **Smart Khata Digitisation:** Upload a photo of a handwritten credit notebook to extract customer names, amounts, and dates into a digital ledger.
+* **Bill and Order Intelligence:** Convert paper supplier bills, WhatsApp order screenshots, and voice notes into structured business records.
+* **AI Payment Assistant:** Identify pending payments and generate polite reminders in Marathi, Hindi, and English with UPI payment details.
+* **Business Insights:** View total outstanding credit, recorded transactions, and daily activity on a simple dashboard.
+* **Review Before Saving:** Verify and edit all AI-extracted entries before saving them to the ledger.
+
+---
 
 ## How It Works
 
-### 1. Create
-* **Input:** Upload 3–4 raw phone photos or short clips and speak a casual one-line brief in Marathi, Hindi, or English.
-* **Analysis & Storyboard:** Gemini Vision evaluates lighting and visual appeal, picks the strongest hook frame, and builds a beat-synced 15-second Reel storyboard with editing cues.
-* **Audio & Copy:** Writes localized captions and hashtags and generates playable AI voiceover audio in the owner's preferred language.
+1. **Upload:** Capture a photo of a khata page, upload a bill or screenshot, or record a voice note.
+2. **Extract:** Google Gemini processes the input and extracts structured transaction details.
+3. **Verify:** The shopkeeper reviews and confirms the extracted information.
+4. **Track:** Monitor pending balances and send payment reminders directly from the dashboard.
 
-### 2. Track
-* **Insights Extraction:** Upload a screenshot of Instagram Insights to extract views, likes, reach, and saves.
-* **Plain-Language Summary:** Explains week-over-week growth in clear, everyday local language instead of marketing jargon.
-
-### 3. Grow
-* **Community Replies:** Drafts warm replies to customer comments.
-* **Next-Step Strategy:** Acts as a pocket PR manager by recommending the exact next Reel idea or local campaign to bring more customers into the store.
+---
 
 ## Tech Stack
-* **AI Engine:** Google Gemini (Multimodal Vision, Audio, and Text)
-* **Deployment:** Google Cloud Run
+
+* **AI Engine:** Google Gemini
+* **Frontend:** [Frontend Technology]
+* **Backend:** [Backend Technology]
+* **Database:** [Database Technology]
+* **Deployment:** [Cloud Platform]
+
+---
+
+## Why It Matters
+
+Small businesses do not need complicated accounting software or manual data entry. By working directly with existing notebooks, bills, and voice notes, Puneri Khata-Lens saves time, reduces missed entries, and helps shopkeepers track payments clearly.
+
+---
+
+## Future Scope
+
+* Inventory management and low-stock alerts
+* Automated financial reports
+* Supplier payment tracking
+* WhatsApp Business integration
+
+---
+
+*Puneri Khata-Lens: Turning traditional khatas into intelligent digital business assistants.*
+
+
