@@ -1,5 +1,5 @@
 # puneri-khata-lens
-# Puneri Khata-Lens
+
 
 **AI-Powered Digital Bookkeeping for Local Businesses**
 
